@@ -18,24 +18,26 @@ Snake Nexus Security is an independent South African technology company focused 
 
 Our approach is based on reproducible development, clear documentation and hands-on testing. Research prototypes are identified as such; a source snapshot is not a claim of production readiness.
 
-## Featured repositories
+## Public engineering portfolio
+
+Eight public project repositories, spanning independent software and hardware research, Linux systems, developer tooling and web development.
 
 | Project | Engineering focus | Development status |
 | --- | --- | --- |
 | [**Lucy AI**](https://github.com/Snake-Nexus-Security/lucy-ai) | Local-first Python assistant, scheduling, learning and automation research | v0.2.0 Genesis · prototype |
 | [**Snake Nexus Security OS**](https://github.com/Snake-Nexus-Security/snake-nexus-os) | Arch Linux live-system research, boot and desktop branding | v2.2.4 · development preview |
+| [**Snake Nexus Kernel**](https://github.com/Snake-Nexus-Security/snake-nexus-kernel) | Customised Arch Linux kernel packaging and AppArmor configuration | Genesis v1.0 · development preview |
 | [**SNDE — Snake Nexus Desktop Environment**](https://github.com/Snake-Nexus-Security/snde) | C++17 and Qt Quick desktop shell, Openbox integration and Linux system monitoring | v0.1.0 Genesis · experimental shell |
+| [**Nexus Dev**](https://github.com/Snake-Nexus-Security/nexus-dev) | Linux development CLI, 16 embedded smoke-test projects and reusable project scaffolding | v0.3.0 · development preview |
+| [**ESP32 Wi-Fi Node**](https://github.com/Snake-Nexus-Security/esp32-wifi-node) | Local networking, TFT status interface and Arduino Uno controller integration | v0.1.0 · development prototype |
+| [**Snake Nexus SPI Flash Programmer**](https://github.com/Snake-Nexus-Security/spi-flash-programmer) | ESP32-based chip identification and read-only hardware diagnostics | v0.3.0-dev · research prototype |
 | [**Company Website**](https://github.com/Snake-Nexus-Security/company-website) | Company portfolio, responsive web development and project information | v5.2 · website source |
 
-## Hardware research and other projects
+All eight repositories are publicly viewable. Each project's README describes its source, validation boundaries, pending tests and licensing status. Public visibility is not a guarantee of production readiness or an open-source license.
 
-| Project | Engineering focus | Development status |
-| --- | --- | --- |
-| **ESP32 Wi-Fi Node** | Local networking, TFT status interface and Arduino Uno controller integration | v0.1.0 · development prototype |
-| **Snake Nexus SPI Flash Programmer** | ESP32-based chip identification and read-only hardware diagnostics | v0.3.0-dev · research prototype |
-| **Evidence Integrity Manager** | Digital forensics and evidence-integrity research | Featured in the founder's portfolio |
+## Additional research
 
-Some hardware projects remain under development or source review. Availability and supported functionality are documented individually.
+The founder's portfolio also includes Evidence Integrity Manager, a digital forensics and evidence-integrity research project. It is not counted among the eight repositories above.
 
 ## Engineering services
 
