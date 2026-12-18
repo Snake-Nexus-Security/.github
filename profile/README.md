@@ -4,7 +4,7 @@
 
 # Snake Nexus Security (Pty) Ltd
 
-**Software engineering · Embedded systems · Linux · AI automation**
+**Software engineering · Embedded systems · Linux development · AI automation**
 
 Johannesburg, South Africa | Remote freelance and contract engineering
 
@@ -12,11 +12,30 @@ Johannesburg, South Africa | Remote freelance and contract engineering
 
 </div>
 
-## About us
+## About the company
 
-Snake Nexus Security is an independent South African technology company focused on solving practical software and hardware engineering problems. Our approach combines reproducible development, clear documentation and hands-on testing.
+Snake Nexus Security is an independent South African technology company focused on practical software and hardware engineering. We develop, document and validate our own systems while offering scoped engineering services to clients.
 
-We work on scoped engineering projects, from software debugging and automated workflows to embedded system integration and custom Linux development.
+Our approach is based on reproducible development, clear documentation and hands-on testing. Research prototypes are identified as such; a source snapshot is not a claim of production readiness.
+
+## Featured repositories
+
+| Project | Engineering focus | Development status |
+| --- | --- | --- |
+| [**Lucy AI**](https://github.com/Snake-Nexus-Security/lucy-ai) | Local-first Python assistant, scheduling, learning and automation research | v0.2.0 Genesis · prototype |
+| [**Snake Nexus Security OS**](https://github.com/Snake-Nexus-Security/snake-nexus-os) | Arch Linux live-system research, boot and desktop branding | v2.2.4 · development preview |
+| [**SNDE — Snake Nexus Desktop Environment**](https://github.com/Snake-Nexus-Security/snde) | C++17 and Qt Quick desktop shell, Openbox integration and Linux system monitoring | v0.1.0 Genesis · experimental shell |
+| [**Company Website**](https://github.com/Snake-Nexus-Security/company-website) | Company portfolio, responsive web development and project information | v5.2 · website source |
+
+## Hardware research and other projects
+
+| Project | Engineering focus | Development status |
+| --- | --- | --- |
+| **ESP32 Wi-Fi Node** | Local networking, TFT status interface and Arduino Uno controller integration | v0.1.0 · development prototype |
+| **Snake Nexus SPI Flash Programmer** | ESP32-based chip identification and read-only hardware diagnostics | v0.3.0-dev · research prototype |
+| **Evidence Integrity Manager** | Digital forensics and evidence-integrity research | Featured in the founder's portfolio |
+
+Some hardware projects remain under development or source review. Availability and supported functionality are documented individually.
 
 ## Engineering services
 
@@ -29,15 +48,7 @@ We work on scoped engineering projects, from software debugging and automated wo
 | Quality assurance | Functional testing, defect reproduction and verification reports |
 | Defensive security | Authorised configuration review and remediation documentation |
 
-## Research & development
-
-| Project | Status |
-| --- | --- |
-| **Snake Nexus Security OS** — custom Arch Linux live system | In development |
-| **Lucy AI** — local voice assistant for schedules and spoken briefings | Prototype |
-| **Evidence Integrity Manager** — digital forensics project | Published via founder's portfolio |
-
-## Open-source engineering
+## Open-source contributions
 
 Our founder's public contributions include:
 
@@ -45,11 +56,11 @@ Our founder's public contributions include:
 - [DisplayDrivers #6](https://github.com/bmorcelli/DisplayDrivers/pull/6) — CO5300 display library compatibility.
 - [Bruce firmware #3218](https://github.com/BruceDevices/firmware/pull/3218) — Guition ESP32-S3 board integration and hardware validation.
 
-These contributions remain hosted in their original repositories. Our company organisation is a new home for future company-owned projects.
+These contributions remain in their original upstream repositories. The linked pull requests provide the authoritative record of their status.
 
 ## Work with us
 
-We are available for remote freelance and contract engineering engagements. Tell us about your requirements, platform, desired deliverables, budget and timeline so we can agree a suitable project scope.
+We are available for remote freelance and contract engineering engagements. Contact us with your requirements, target platform, desired deliverables, budget and timeline so we can agree a suitable project scope.
 
 **Email:** [snakenexusdev@gmail.com](mailto:snakenexusdev@gmail.com)  
 **Website:** [snakenexussecurity.netlify.app](https://snakenexussecurity.netlify.app/)
